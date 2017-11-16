@@ -17,4 +17,12 @@ now replace `.git/config` with the following:
 [remote "origin"]
     url = git@github.com:pigoz/mplayer-svn.git
     fetch = +refs/heads/*:refs/remotes/origin/*
-```         
+```
+
+Then
+
+```
+git svn rebase
+git checkout -f // for some reason git-svn leaves stuff in the staging area
+git push origin master
+```        
